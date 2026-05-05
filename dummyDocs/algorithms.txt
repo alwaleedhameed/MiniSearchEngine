@@ -1,0 +1,1 @@
+An algorithm is a step-by-step procedure for solving a problem. Algorithms are fundamental to computer science and programming. Sorting algorithms include quicksort, mergesort, and bubblesort. Search algorithms help find data efficiently. The efficiency of an algorithm is measured by its time and space complexity.

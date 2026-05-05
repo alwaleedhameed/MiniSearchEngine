@@ -1,0 +1,1 @@
+Python is a high-level programming language. Python is widely used in data science and machine learning. Python is easy to learn and has a simple syntax. Many universities teach Python as a first programming language. Python is popular for scripting and automation tasks.

@@ -1,0 +1,1 @@
+A search engine is a software system that indexes documents and retrieves relevant results. Search engines use inverted indexes to map terms to documents. Ranking algorithms determine the order of search results. Google is the most popular search engine in the world. Building a search engine requires knowledge of data structures and algorithms.

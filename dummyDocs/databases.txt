@@ -1,0 +1,1 @@
+A database is an organized collection of data. Databases are used to store and retrieve information efficiently. SQL is a language used to query relational databases. Popular databases include MySQL, PostgreSQL, and SQLite. Database indexing improves the performance of search queries.

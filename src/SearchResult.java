@@ -11,6 +11,10 @@ public class SearchResult implements Comparable<SearchResult> {
         return doc;
     }
 
+    public double getScore() {
+        return score;
+    }
+
     @Override
     public int compareTo(SearchResult other) {
         return Double.compare(other.score, this.score);

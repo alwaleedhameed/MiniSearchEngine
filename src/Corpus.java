@@ -25,4 +25,8 @@ public class Corpus {
     public List<Document> getDocuments() {
         return docs;
     }
+
+    public int size() {
+        return docs.size();
+    }
 }

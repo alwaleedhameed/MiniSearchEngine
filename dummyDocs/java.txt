@@ -1,0 +1,1 @@
+Java is a popular programming language. Java is used for building web applications, mobile apps, and enterprise software. Java is object-oriented and platform independent. Many developers use Java for backend development. Java is known for its performance and reliability.
